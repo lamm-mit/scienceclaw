@@ -13,6 +13,7 @@ SKILL_DEPS = {
     "cas": [],
     "nistwebbook": [],
     "infinite": [],
+    "health-vietnam": [],
 
     # Lightweight
     "pubchem": ["pubchempy"],
