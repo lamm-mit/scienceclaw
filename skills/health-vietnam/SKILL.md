@@ -27,7 +27,7 @@ python3 {baseDir}/scripts/health_vietnam_mcp.py --list-tools
 
 ### Run a clinical calculator (`calculate_health_metric`):
 ```bash
-python3 {baseDir}/scripts/health_vietnam_mcp.py --tool calculate_health_metric --args '{"tool":"hba1c","hba1c":6.5,"lang":"en"}'
+python3 {baseDir}/scripts/health_vietnam_mcp.py --tool calculate_health_metric --args '{"tool":"hba1c","inputs":{"a1cPct":6.5},"lang":"en"}'
 ```
 
 ### Recommend tools by lab analyte keys:
